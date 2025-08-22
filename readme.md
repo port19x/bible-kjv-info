@@ -9,13 +9,9 @@
 
 ## Preview
 
-TODO
-
-![preview](https://github.com/port19x/haproxy-mode/assets/82055622/17b2bbad-dfdb-4c92-8e80-2f8186a0d5f9)
+![preview](./preview.png)
 
 *modus-vivendi theme*
-
-To convert the .texi format to compiled .info format use: ~makeinfo --no-split kjv.texi -o kjv.info~
 
 ## License
 
